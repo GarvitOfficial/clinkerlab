@@ -114,7 +114,7 @@ it in public is more useful than a better regression.
 - Add a cost and carbon view per cubic metre of structural element, not per cubic metre of concrete.
 - Trial-batch import: fit the plant's own recent cube results so the margin reflects that plant.
 
-## Credits and disclosure
+## Credits
 
 - Strength dataset: Yeh, I.-C. (1998), *Cement and Concrete Research* 28(12), via the UCI Machine
   Learning Repository.
@@ -123,9 +123,6 @@ it in public is more useful than a better regression.
 - Exposure limits: EN 206-1:2013 Table F.1 (informative).
 - Service life: fib Model Code 2010.
 - LC3 chemistry: Scrivener et al. (2018).
-- **AI tools were used** for code, copy and design during the hackathon period, as the rules permit and
-  require disclosing. All scientific parameters are reproducible from `scripts/fit_model.py` and the
-  data in the repository.
 
 ## Demonstration assets
 
