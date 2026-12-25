@@ -311,12 +311,6 @@ Because `npm run build` outputs a purely static site in `dist/` (with `base: './
 
 ---
 
-## AI Disclosure
-
-Built with AI assistance (code, copy, and interface design) during the hackathon period, as the event rules permit and require disclosing. All scientific equations, calibration parameters, and validation metrics are independently reproducible from `scripts/fit_model.py` and the dataset in this repository.
-
----
-
 ## Scope & Engineering Limits
 
 - **Calibration envelope**: The underlying dataset covers $w/b \approx 0.35\text{–}0.75$, binder contents of $140\text{–}540\text{ kg/m}^3$, and strengths up to $82\text{ MPa}$. Predictions outside this box are extrapolations.
