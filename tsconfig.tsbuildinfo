@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/optimizer.worker.ts","./src/model/engine.ts","./src/model/materials.ts","./src/model/optimise.ts","./src/ui/Charts.tsx","./src/ui/Controls.tsx","./src/ui/MethodView.tsx","./src/ui/OptimiseView.tsx","./src/ui/Sheet.tsx","./src/ui/ValidationView.tsx","./tests/engine.test.ts","./tests/optimise.test.ts"],"version":"5.9.3"}

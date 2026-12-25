@@ -1,0 +1,13 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] });
+const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+const p = await ctx.newPage();
+await p.goto('http://localhost:8088/', { waitUntil: 'networkidle' });
+await p.waitForTimeout(2600);
+const w = await p.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
+console.log('widths', JSON.stringify(w));
+await p.screenshot({ path: 'assets/screenshots/09-mobile.png' });
+await p.evaluate(() => window.scrollTo(0, 1100));
+await p.waitForTimeout(400);
+await p.screenshot({ path: 'assets/screenshots/10-mobile-mix.png' });
+await b.close();

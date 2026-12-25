@@ -1,0 +1,11 @@
+import { chromium } from 'playwright-core';
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] });
+const p = await b.newPage({ viewport: { width: 1440, height: 1000 } });
+p.on('console', m => console.log('CONSOLE', m.type(), m.text()));
+p.on('pageerror', e => console.log('PAGEERROR', e.message));
+p.on('worker', w => console.log('WORKER', w.url()));
+await p.goto('http://localhost:8088/', { waitUntil: 'networkidle' });
+await p.waitForTimeout(3000);
+const txt = await p.textContent('.verdict');
+console.log('VERDICT:', txt.replace(/\s+/g,' ').slice(0,300));
+await b.close();

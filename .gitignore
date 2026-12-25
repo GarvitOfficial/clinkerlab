@@ -1,0 +1,5 @@
+node_modules
+dist
+concrete.xls
+*.log
+.DS_Store
